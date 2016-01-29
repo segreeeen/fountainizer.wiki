@@ -21,6 +21,7 @@ an Example:
     Hi!
 
 so now, that might seem lazy, but actually, if you NOW feel like it you can be a lot more lazy, e.g.:
+
     char := c
     What are you doing?
     
