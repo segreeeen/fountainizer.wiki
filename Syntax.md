@@ -41,7 +41,9 @@ this will just not work and will be interpreted wrongly. What you can do however
     I'm fat.
 
 but this is not really recommended yet, because there is a bug that let's the charactername 
+
     *FATCHARNAME*
+
 including the asterisks in the characterpage... But well, you may use it anyway.
     
 
