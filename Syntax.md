@@ -30,7 +30,7 @@ so now, that might seem lazy, but actually, if you NOW feel like it you can be a
 
 of course using only a single character as charactername doesn't add to the readability of the raw script. But anyway, you can define as many abbreviations as you like, and you also can abbreviate abbreviations (which of course will be substituted by the original Charactername).
 
-What you can't do (as of yet) is make abbreviated names bold, by that I mean doing things like
+What you can't do (as of yet) is to style abbreviations, by that I mean doing things like
 
     *b*
     Hey, where are you going?
