@@ -3,7 +3,7 @@ For the most part, the syntax compatible woth fountainizer, is the Fountain synt
 As of yet, it's not much, but there will be more in the future.
 
 ### Character Name Abbreviation 
-Because to some (extremely lazy) people (like me) it seems annoying, to write a Charactername in all UPPERCASE, because it's slightly more work to hold down shift while typing, and ... it's just annoying. So we came up with a solution to that problem... 
+To some (extremely lazy) people (like me) it seems annoying, to write a Charactername in all UPPERCASE, (because it's slightly more work to hold down shift while typing, and ... it's just annoying.) we came up with a solution to that problem... 
 
 Abbreviations!!! (because there is no such thing as autocompletion in "Editor" or "GEdit" for example.) 
 
